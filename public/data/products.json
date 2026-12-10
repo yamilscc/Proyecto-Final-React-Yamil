@@ -4,7 +4,7 @@
     "name": "Headset Aeronáutico ANR Pro",
     "description": "Auriculares de aviación con cancelación activa de ruido, almohadillas de gel ultra suaves y micrófono con filtro de viento para cabina.",
     "price": 185000,
-    "image": "/img/footware/headset-pro.jpg",
+    "image": "/img/equipamiento/headset-pro.svg",
     "category": "equipamiento"
   },
   {
@@ -12,39 +12,63 @@
     "name": "Piernera de Vuelo VFR/IFR",
     "description": "Kneeboard de aluminio anodizado con clip de sujeción firme, guía rápida de comunicaciones y banda elástica antideslizante.",
     "price": 32500,
-    "image": "/img/footware/piernera-vuelo.jpg",
+    "image": "/img/equipamiento/piernera-vuelo.svg",
     "category": "equipamiento"
   },
   {
     "id": 3,
-    "name": "Maqueta Airbus A380 Escala 1:200",
-    "description": "Modelo de colección fabricado en resina maciza con tren de aterrizaje detallado, librea clásica y base exhibidora de madera.",
-    "price": 68900,
-    "image": "/img/footware/maqueta-a380.jpg",
-    "category": "maquetas"
+    "name": "Computador de Vuelo E6B",
+    "description": "Computador circular de aluminio para calcular consumo, tiempo en ruta y corrección por viento. No necesita baterías.",
+    "price": 38000,
+    "image": "/img/equipamiento/computador-e6b.svg",
+    "category": "equipamiento"
   },
   {
     "id": 4,
-    "name": "Maqueta Cessna 152 Die-Cast 1:72",
-    "description": "Réplica metálica de alta precisión con hélice móvil, detalles de cabina visibles y acabado pintado a mano.",
-    "price": 41000,
-    "image": "/img/footware/maqueta-c152.jpg",
+    "name": "Maqueta Airbus A380 Escala 1:200",
+    "description": "Modelo de colección fabricado en resina maciza con tren de aterrizaje detallado, librea clásica y base exhibidora de madera.",
+    "price": 68900,
+    "image": "/img/maquetas/maqueta-a380.svg",
     "category": "maquetas"
   },
   {
     "id": 5,
-    "name": "Campera Bomber Flight Crew",
-    "description": "Chaqueta clásica de nylon impermeable en azul marino con parche bordado, bolsillo utilitario en manga y cinta Remove Before Flight.",
-    "price": 74000,
-    "image": "/img/footware/campera-bomber.jpg",
-    "category": "indumentaria"
+    "name": "Maqueta Cessna 152 Die-Cast 1:72",
+    "description": "Réplica metálica de alta precisión con hélice móvil, detalles de cabina visibles y acabado pintado a mano.",
+    "price": 41000,
+    "image": "/img/maquetas/maqueta-c152.svg",
+    "category": "maquetas"
   },
   {
     "id": 6,
+    "name": "Maqueta Boeing 747 Escala 1:200",
+    "description": "Réplica de la reina de los cielos con sus cuatro turbinas, cubierta superior y base exhibidora.",
+    "price": 72500,
+    "image": "/img/maquetas/maqueta-b747.svg",
+    "category": "maquetas"
+  },
+  {
+    "id": 7,
+    "name": "Campera Bomber Flight Crew",
+    "description": "Chaqueta clásica de nylon impermeable en azul marino con parche bordado, bolsillo utilitario en manga y cinta Remove Before Flight.",
+    "price": 74000,
+    "image": "/img/indumentaria/campera-bomber.svg",
+    "category": "indumentaria"
+  },
+  {
+    "id": 8,
     "name": "Lentes Aviador Polarizados Clásicos",
     "description": "Armazón metálico ultraliviano diseñado para usar cómodamente debajo de los auriculares sin perder el sello acústico.",
     "price": 48500,
-    "image": "/img/footware/lentes-aviador.jpg",
+    "image": "/img/indumentaria/lentes-aviador.svg",
+    "category": "indumentaria"
+  },
+  {
+    "id": 9,
+    "name": "Gorra Piloto Flight Store",
+    "description": "Gorra de gabardina azul marino con insignia alada bordada y cierre regulable.",
+    "price": 18500,
+    "image": "/img/indumentaria/gorra-piloto.svg",
     "category": "indumentaria"
   }
 ]
