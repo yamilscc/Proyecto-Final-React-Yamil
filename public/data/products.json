@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Headset Aeronáutico ANR Pro",
+    "description": "Auriculares de aviación con cancelación activa de ruido, almohadillas de gel ultra suaves y micrófono con filtro de viento para cabina.",
+    "price": 185000,
+    "image": "/img/footware/headset-pro.jpg",
+    "category": "equipamiento"
+  },
+  {
+    "id": 2,
+    "name": "Piernera de Vuelo VFR/IFR",
+    "description": "Kneeboard de aluminio anodizado con clip de sujeción firme, guía rápida de comunicaciones y banda elástica antideslizante.",
+    "price": 32500,
+    "image": "/img/footware/piernera-vuelo.jpg",
+    "category": "equipamiento"
+  },
+  {
+    "id": 3,
+    "name": "Maqueta Airbus A380 Escala 1:200",
+    "description": "Modelo de colección fabricado en resina maciza con tren de aterrizaje detallado, librea clásica y base exhibidora de madera.",
+    "price": 68900,
+    "image": "/img/footware/maqueta-a380.jpg",
+    "category": "maquetas"
+  },
+  {
+    "id": 4,
+    "name": "Maqueta Cessna 152 Die-Cast 1:72",
+    "description": "Réplica metálica de alta precisión con hélice móvil, detalles de cabina visibles y acabado pintado a mano.",
+    "price": 41000,
+    "image": "/img/footware/maqueta-c152.jpg",
+    "category": "maquetas"
+  },
+  {
+    "id": 5,
+    "name": "Campera Bomber Flight Crew",
+    "description": "Chaqueta clásica de nylon impermeable en azul marino con parche bordado, bolsillo utilitario en manga y cinta Remove Before Flight.",
+    "price": 74000,
+    "image": "/img/footware/campera-bomber.jpg",
+    "category": "indumentaria"
+  },
+  {
+    "id": 6,
+    "name": "Lentes Aviador Polarizados Clásicos",
+    "description": "Armazón metálico ultraliviano diseñado para usar cómodamente debajo de los auriculares sin perder el sello acústico.",
+    "price": 48500,
+    "image": "/img/footware/lentes-aviador.jpg",
+    "category": "indumentaria"
+  }
+]
