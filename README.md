@@ -15,7 +15,7 @@ Después abrir la dirección que muestra la consola (por defecto http://localhos
 
 ## Deploy
 
-Link: _pendiente_
+Link: https://proyecto-final-react-yamil.vercel.app/
 
 ## Usuario admin de prueba
 
