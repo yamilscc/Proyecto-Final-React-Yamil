@@ -12,6 +12,8 @@ function App() {
       <main>
         <Routes>
           <Route path="/" element={<ItemListContainer />} />
+          {/* Ruta para filtrar por categoria */}
+          <Route path="/category/:category" element={<ItemListContainer />} />
           <Route path="/product/:id" element={<ItemDetailContainer />} />
           <Route path="/cart" element={<h1>Carrito</h1>} />
         </Routes>
