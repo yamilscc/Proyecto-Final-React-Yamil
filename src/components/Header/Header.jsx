@@ -9,12 +9,10 @@ export const Header = () => {
       <div className="logo-container">
         <Link to={"/"}>
           <img src={logo} alt="Logo Flight Store" />
-          <span>Reactiva</span>
+          <span>Flight Store</span>
         </Link>
       </div>
       <Nav />
     </header>
   );
 };
-
-export default Header;
